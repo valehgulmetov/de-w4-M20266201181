@@ -1,0 +1,16 @@
+# Data qatları və baza repoya yüklənmir (bronze/silver/gold, DuckDB)
+data/
+*.duckdb
+*.duckdb.wal
+
+# Mühit və sirlər
+.venv/
+.venv-airflow/
+.env
+airflow_home/
+
+__pycache__/
+*.pyc
+*.docx
+logs/api_server.out
+.shots/
